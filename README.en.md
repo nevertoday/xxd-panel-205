@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 205｜Warm Organic Photo and Line Collage
+# XXD Panel 205｜Cloud-Shaped Photo · Hand-Drawn Linework · Lifestyle Quarterly
 
 **Crops a photo into a rounded organic shape with fine hand-drawn lines, warm tones and a terracotta accent.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A photo cut with a curved edge sits on ivory paper, and fine lines reach out from the cut to continue the drawing. A touch of clay orange sits nearby, with plenty of open space all around.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="Bright red strawberries, now matte"><br><strong>Bright red strawberries, now matte</strong><br>In the lower-left corner of the image of the smiling person covering their mouth, two clay-orange strawberries are printed. The juicy red fruit takes on a dry, powdery look, like a stamp on cotton paper. That slightly rough texture keeps it from competing with the smile.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="Gulls flying beyond the cut"><br><strong>Gulls flying beyond the cut</strong><br>In the image of the older person by the sea, two gulls drawn in linework fly beyond the cut edge. On the left, a fine arc extends from the photographed gull's wingtip; on the right, a line-drawn bird spreads its wings beside the edge. It looks as if the flock is still flying out of the picture.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Cut the subject into a rounded organic shape and place it in the lower part of the image, off to one side, or wherever the visual centre of gravity feels right. Then continue fine hand-drawn lines out from the cut edge so the photo connects to the paper. Finish with one touch of clay orange to brighten it.
+
+Copy this line:
+
+> Ivory paper background, subject cut into a rounded organic shape and placed in the lower middle or off to one side, with open space all around; fine hand-drawn linework extending through the cut edge, a small clay-orange colour accent, and a short phrase in small type.
+
+**When to use it:** For everyday photos in soft light: flowers on a table, a smiling face, gulls by the sea, or apples in sunlight.
+
+**Formerly:** Warm Organic Photo and Line Collage<br>**Keywords:** Organic-shape crop · Photo plus line art · Light collage · Warm muted palette · One warm orange accent
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 205 prompt.
 
-- **What it looks like:** The subject of your photo is cut into a rounded, irregular organic shape that keeps some of the real photo texture, with fine, light hand-drawn line work or outline illustration laid over it; the lines can cross the subject, run out into the whitespace or go past the cut edge. Around it are only a few tiny hand-drawn symbols, colour patches or everyday details as echoes. The base is warm white, cream, oat, light camel and sand, held down here and there by coffee brown, deep olive or ink grey, with one spot of terracotta or soft salmon orange. The subject is small, the whitespace wide, and a few thin, magazine-style lines of text sit in the whitespace, along the subject's edge or between the organic shapes.
-- **Keywords:** Organic-shape crop · Photo plus line art · Light collage · Warm muted palette · One warm orange accent
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
